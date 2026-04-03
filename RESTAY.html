@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RE:STAY | 호텔 가구 선순환 플랫폼</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Noto+Sans+KR:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans KR', 'Inter', sans-serif; }
+        .hero-gradient { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=80&w=2000'); background-size: cover; background-position: center; }
+        .glass-nav { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); border-bottom: 1px solid rgba(0,0,0,0.1); }
+        .clean-tag { background: #000; color: #fff; padding: 2px 8px; font-weight: 700; border-radius: 4px; }
+    </style>
+</head>
+<body class="bg-white text-black">
+
+    <!-- Navigation -->
+    <nav class="glass-nav fixed top-0 w-full z-50">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-2xl font-extrabold tracking-tighter">RE:STAY</div>
+            <div class="hidden md:flex space-x-10 text-sm font-semibold uppercase tracking-widest">
+                <a href="#about" class="hover:opacity-50 transition">About</a>
+                <a href="#process" class="hover:opacity-50 transition">Process</a>
+                <a href="#shop" class="hover:opacity-50 transition">Shop</a>
+                <a href="#esg" class="hover:opacity-50 transition">ESG Report</a>
+            </div>
+            <div>
+                <a href="#contact" class="border-2 border-black px-6 py-2 text-sm font-bold hover:bg-black hover:text-white transition">Partner Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient h-screen flex items-center justify-center text-center text-white pt-20">
+        <div class="max-w-4xl px-6">
+            <h2 class="text-lg md:text-xl font-light tracking-[0.5em] mb-6 uppercase animate-fade-in">Sustainability Meets Luxury</h2>
+            <h1 class="text-5xl md:text-8xl font-extrabold tracking-tighter leading-none mb-8">
+                5성급 가치를<br>내 방으로
+            </h1>
+            <p class="text-lg md:text-2xl font-light mb-12 opacity-80 leading-relaxed">
+                검증된 위생과 압도적인 내구성.<br>
+                호텔의 폐기물을 당신의 일상을 채우는 프리미엄 가구로 바꿉니다.
+            </p>
+            <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+                <a href="#shop" class="bg-white text-black px-10 py-5 text-lg font-bold w-full md:w-auto hover:bg-gray-200 transition">가구 보러가기</a>
+                <a href="#contact" class="border border-white px-10 py-5 text-lg font-bold w-full md:w-auto hover:bg-white hover:text-black transition">호텔 파트너 신청</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Value Stats -->
+    <section id="esg" class="py-24 bg-gray-50 border-y border-gray-200">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                <div>
+                    <div class="text-5xl font-black mb-2">- 3,420t</div>
+                    <p class="text-gray-500 font-medium">연간 폐기물 감축량</p>
+                </div>
+                <div>
+                    <div class="text-5xl font-black mb-2">1/5</div>
+                    <p class="text-gray-500 font-medium">시중가 대비 평균 가격</p>
+                </div>
+                <div>
+                    <div class="text-5xl font-black mb-2">99.9%</div>
+                    <p class="text-gray-500 font-medium">살균 및 방역 인증</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Problem & Solution -->
+    <section id="about" class="py-32">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-24 items-center">
+                <div>
+                    <div class="text-sm font-bold uppercase tracking-widest text-gray-400 mb-4">Why RE:STAY?</div>
+                    <h2 class="text-4xl md:text-5xl font-black tracking-tight mb-8 leading-tight">
+                        호텔의 폐기 고민과<br>1인 가구의 품질 고민을<br>동시에 해결합니다.
+                    </h2>
+                    <p class="text-xl text-gray-600 leading-relaxed mb-10">
+                        리노베이션 시 버려지는 수천 톤의 가구들. 호텔은 폐기 비용과 ESG 지표 사이에서 고민하고, 1인 가구는 높은 가구 가격과 중고 가구의 위생 불안 사이에서 망설입니다.
+                    </p>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <span class="text-2xl font-bold italic">01</span>
+                            <div>
+                                <h4 class="font-bold text-lg">압도적인 내구성</h4>
+                                <p class="text-gray-500">일반 가정용보다 3배 이상 높은 사양으로 제작된 호텔급 내구성을 그대로 유지합니다.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span class="text-2xl font-bold italic">02</span>
+                            <div>
+                                <h4 class="font-bold text-lg">클린 인증 리퍼브</h4>
+                                <p class="text-gray-500">전문 장인과 방역 팀이 4단계 공정을 거쳐 베드버그 및 위생 우려를 완벽히 차단합니다.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative bg-gray-100 p-8">
+                    <div class="border-[10px] border-black p-10">
+                        <h3 class="text-3xl font-black mb-6 italic">Clean Tag System</h3>
+                        <p class="text-lg text-gray-700 mb-8 font-medium">
+                            모든 RE:STAY 제품에는 수거 호텔 정보, 리퍼브 공정 일자, 살균 인증번호가 포함된 고유 태그가 부착됩니다.
+                        </p>
+                        <div class="bg-white p-6 border-2 border-dashed border-gray-300">
+                            <div class="flex justify-between items-center mb-4">
+                                <span class="text-xs font-bold text-gray-400">SERIAL NO. RS-2024-0812</span>
+                                <span class="clean-tag uppercase">Certified</span>
+                            </div>
+                            <div class="text-2xl font-black mb-1">MARQUIS ARMCHAIR</div>
+                            <div class="text-sm font-semibold text-gray-500 mb-4">Collection from Josun Hotel</div>
+                            <div class="h-1 bg-black w-full mb-4"></div>
+                            <div class="text-xs font-bold uppercase tracking-widest text-center">Sanitized & Refurbished by RE:STAY</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process -->
+    <section id="process" class="py-32 bg-black text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-black mb-16 text-center">4 Stages of Restoration</h2>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="border-t border-gray-800 pt-8">
+                    <span class="text-6xl font-black block mb-6 opacity-20">01</span>
+                    <h3 class="text-2xl font-bold mb-4">수거 (Collect)</h3>
+                    <p class="text-gray-400 leading-relaxed">4-5성급 호텔 체인과의 파트너십을 통해 원형이 잘 보존된 가구만을 선별하여 대량 수거합니다.</p>
+                </div>
+                <div class="border-t border-gray-800 pt-8">
+                    <span class="text-6xl font-black block mb-6 opacity-20">02</span>
+                    <h3 class="text-2xl font-bold mb-4">방역 (Sanitize)</h3>
+                    <p class="text-gray-400 leading-relaxed">고온 스팀 살균 및 전문 방역 처리를 통해 보이지 않는 오염과 해충을 99.9% 제거합니다.</p>
+                </div>
+                <div class="border-t border-gray-800 pt-8">
+                    <span class="text-6xl font-black block mb-6 opacity-20">03</span>
+                    <h3 class="text-2xl font-bold mb-4">보수 (Refurbish)</h3>
+                    <p class="text-gray-400 leading-relaxed">전문 목공/도장 장인이 미세 스크래치부터 구조적 안정성까지 새 제품 수준으로 복원합니다.</p>
+                </div>
+                <div class="border-t border-gray-800 pt-8">
+                    <span class="text-6xl font-black block mb-6 opacity-20">04</span>
+                    <h3 class="text-2xl font-bold mb-4">검수 (Certified)</h3>
+                    <p class="text-gray-400 leading-relaxed">최종 품질 검사를 통과한 제품에 한해 RE:STAY 고유의 클린 인증 태그를 부여합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="contact" class="py-32">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="text-4xl md:text-5xl font-black tracking-tight mb-8">호텔 파트너를 기다립니다.</h2>
+            <p class="text-xl text-gray-500 mb-12">
+                리노베이션 비용 절감과 정량적인 ESG 성과 보고서가 필요하신가요?<br>
+                RE:STAY의 원스톱 관리 시스템으로 호텔의 브랜드 가치를 지속가능하게 만드세요.
+            </p>
+            <div class="bg-gray-50 p-12 border-2 border-black">
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <input type="text" placeholder="호텔명" class="w-full px-4 py-4 bg-white border border-gray-300 focus:outline-none focus:border-black font-semibold">
+                        <input type="text" placeholder="담당자 연락처" class="w-full px-4 py-4 bg-white border border-gray-300 focus:outline-none focus:border-black font-semibold">
+                    </div>
+                    <textarea placeholder="문의 내용 (수거 예상 규모 등)" rows="4" class="w-full px-4 py-4 bg-white border border-gray-300 focus:outline-none focus:border-black font-semibold"></textarea>
+                    <button type="button" class="w-full bg-black text-white py-5 text-lg font-black hover:opacity-90 transition uppercase tracking-widest">Send Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-start gap-12">
+                <div>
+                    <div class="text-2xl font-black mb-6 tracking-tighter">RE:STAY</div>
+                    <p class="text-gray-400 text-sm max-w-xs leading-relaxed">
+                        (주)리스테이 | 서울특별시 강남구 테헤란로<br>
+                        사업자등록번호: 000-00-00000<br>
+                        CS: 1600-0000 | partnership@restay.io
+                    </p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-16">
+                    <div>
+                        <h5 class="font-bold text-xs uppercase tracking-widest mb-6">Service</h5>
+                        <ul class="text-sm text-gray-500 space-y-4">
+                            <li><a href="#" class="hover:text-black transition">개인 구매</a></li>
+                            <li><a href="#" class="hover:text-black transition">대량 구독</a></li>
+                            <li><a href="#" class="hover:text-black transition">배송 가이드</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="font-bold text-xs uppercase tracking-widest mb-6">Partners</h5>
+                        <ul class="text-sm text-gray-500 space-y-4">
+                            <li><a href="#" class="hover:text-black transition">호텔 제휴 신청</a></li>
+                            <li><a href="#" class="hover:text-black transition">ESG 리포트 샘플</a></li>
+                            <li><a href="#" class="hover:text-black transition">자원 순환 프로젝트</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h5 class="font-bold text-xs uppercase tracking-widest mb-6">Social</h5>
+                        <ul class="text-sm text-gray-500 space-y-4">
+                            <li><a href="#" class="hover:text-black transition">Instagram</a></li>
+                            <li><a href="#" class="hover:text-black transition">Blog</a></li>
+                            <li><a href="#" class="hover:text-black transition">Youtube</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-20 pt-8 border-t border-gray-100 text-center text-xs text-gray-400 font-medium">
+                &copy; 2024 RE:STAY. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Navigation Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
